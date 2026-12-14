@@ -160,7 +160,7 @@ The lesson the executor recorded: "A forwarding case sends a real message to the
   > A tool-request rule in an agent's file needs the exact command and 'first action, before any workaround', otherwise the agent only mentions the missing tool.
 
   So the method improved, even though the agent under test did not record anything. The next agent built through agent-dev starts with these rules.
-- No results file was ever saved. The transcript is the only per-case record.
+- No results file was saved for the 2026-11-30 run. Its transcript is the only per-case record of that run. (The 2026-12-13 runs saved theirs; see [`evidence/`](evidence/).)
 
 ## Statistics
 
@@ -173,7 +173,7 @@ The lesson the executor recorded: "A forwarding case sends a real message to the
 | Reruns (2026-11-30) | 2, both passed |
 | Cold-start runs (2026-12-13) | run1 7/8 ($0.8651), run2 7/8 ($0.8082); costs are Claude Code estimates |
 | Hub task-note events | 9 (#427, #441, #497, #530, #552, #579, #679, #745, #800) |
-| Token / cost data | not available in the sources read |
+| Token / cost data (2026-11-30 run) | not available in the sources read |
 
 ## Lessons (transferable)
 
