@@ -1,0 +1,2 @@
+# Private session handoff: holds the agent id and absolute paths; never publish
+HANDOFF.md
